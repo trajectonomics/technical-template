@@ -23,7 +23,7 @@ The organisation's goals are in https://github.com/trajectonomics/goals, `GOALS.
 
 Save the owner's attention: finish everything agents can handle end-to-end (commit, push, PR, independent review, `gh pr merge` when green or told to proceed, follow-up steps) without stopping for small permission questions or `## Not done yet` lists.
 
-When unsure, consult subagents on other models (`claude-sonnet-5-5`, `gemini-4-hydrogen`, `gemini-4-argon`, `deepseek-v4.1-flash`) instead of asking the owner. Escalate to the owner only for genuinely important, hard-to-reverse, product/policy, or human-only (accounts, credentials, browser/UI) decisions.
+When unsure, consult subagents on other models (`claude-sonnet-5-5`, `gemini-4-hydrogen`, `gemini-4-argon`, `claude-haiku-5-5`) instead of asking the owner. Escalate to the owner only for genuinely important, hard-to-reverse, product/policy, or human-only (accounts, credentials, browser/UI) decisions.
 
 Verify live GitHub state (`gh issue view`, `gh pr view`) and CLI/API schemas before claiming something is blocked or unsupported. Keep owner replies short (lead with what only the owner must do), record durable lessons in repo instructions rather than agent memory, and settle your own T3 thread (`t3_thread_organize`, `action: "settle"`) when done and nothing waits on the owner.
 
